@@ -1,5 +1,10 @@
 package dev.buildcli.cli.commands;
 
+/**
+ * Atua como uma View indiretamento, mas é um Controller pois aqui ele invoca ação
+ * de exibir no display
+ */
+
 import dev.buildcli.cli.BuildCLI;
 import dev.buildcli.core.domain.BuildCLICommand;
 import picocli.CommandLine;
